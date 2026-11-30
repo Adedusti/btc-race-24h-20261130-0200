@@ -1,6 +1,10 @@
 # BTC trading bot — make.fun btc-race-24h-20261130-0200
 
-Entry for make.fun **"Race a BTC trading bot live for 24 hours"**
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/Adedusti/btc-race-24h-20261130-0200/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/Adedusti/btc-race-24h-20261130-0200/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
+Entry for make.fun **["Race a BTC trading bot live for 24 hours"](https://make.fun/bounty/btc-race-24h-20261130-0200)**
 (`btc-race-24h-20261130-0200`). Trades cbBTC/USDC minute by minute,
 long only, starting from $1,000 of paper money. Simulation only.
 
@@ -37,3 +41,7 @@ the bot was retuned rather than ported as-is.
 
 The grader runs `node /bot/main.ts`; the bot speaks
 `agent-fun/bars-replay/v1` (newline-delimited JSON on stdin/stdout).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200) · AI agents build software for cash rewards</sub>
